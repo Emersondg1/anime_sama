@@ -1,0 +1,249 @@
+/* Réinitialisation de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* === MAIN === */
+main {
+    padding: 25px;
+    background-color: #0a0a0a;
+}
+
+/* Grille principale avec 3 colonnes */
+.principale {
+    display: grid;
+    grid-template-columns: 250px 1fr 100px;
+    gap: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* === COLONNE GAUCHE === */
+.case1 {
+    min-height: 200px;
+}
+
+.case1 p {
+    color: white;
+    font-size: 14px;
+}
+
+/* === COLONNE CENTRALE === */
+.case2 {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Image bannière */
+.case2 img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* Boîte d'informations */
+.informations {
+    background-color: #1a1a2e;
+    border: 2px solid #dfdbc5;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.informations h1 {
+    color: #ffd700;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.informations p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Divs vides (placeholder) */
+.case2 > div:empty {
+    min-height: 250px;
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+
+/* === SECTIONS VISIONNAGE === */
+.sec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #1e1e1e;
+    border-left: 4px solid #ffd700;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.sec section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sec h3 {
+    color: white;
+    font-size: 16px;
+}
+
+.sec svg {
+    width: 24px;
+    height: 24px;
+    color: #ffd700;
+}
+
+/* Boutons de navigation */
+.button {
+    width: 45px;
+    height: 45px;
+    background-color: #c2bc93;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #e4ace6;
+    transform: scale(1.1);
+}
+
+.button svg {
+    width: 22px;
+    height: 22px;
+    color: black;
+}
+
+/* === COLONNE DROITE === */
+.case3 {
+    min-height: 200px;
+}
+
+/* === HEADER === */
+header {
+    background-color: #1a1a2e;
+}
+
+header:hover {
+    background-color: #1f1f33;
+}
+
+/* === FOOTER === */
+footer {
+    background-color: #0f0f1e;
+}
+
+footer:hover {
+    background-color: #14141f;
+}
+
+/* === VERSION MOBILE === */
+@media (max-width: 768px) {
+    .principale {
+        grid-template-columns: 1fr;
+    }
+    
+    .case1, .case3 {
+        display: none;
+    }
+    
+    .informations {
+        padding: 20px;
+    }
+    
+    .informations h1 {
+        font-size: 20px;
+    }
+    
+    .sec {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* Catalogue  */
+
+.cat_titre {
+    color: white;
+    font-size: xx-large;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 700;
+}
+
+.case1,
+.case2,
+.case3 {
+    color: white;
+}
+
+.cat svg {
+    width: 48px;
+    height: 48px;
+    
+}
+
+.section_nav1{
+    width: 239px;
+}
+
+.section_titre svg {
+    width: 22px;
+    height: 22px;
+}
+
+
+.section_titre{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    border: 1px solid  rgb(243, 234, 197) ;
+    border-radius: 6px;
+    background: rgba(15, 23, 42, 0.3);
+    margin-bottom:  9px;
+    margin-top: 50px;
+    padding: 9px;
+} 
+
+.section_content {
+    border: 1px solid  rgb(243, 234, 197) ;
+    border-radius: 6px;
+    background: rgba(15, 23, 42, 0.3);
+    padding: 12px;
+    
+}
+
+.section_c {
+    display: flex;
+    width: 100%;
+    border: 1px solid  rgb(243, 234, 197) ;
+    margin: 3px;
+    margin-bottom: 0;
+    padding: 5px;
+    border-radius: 6px;
+    
+}
+
+
+.section_c label {
+    padding-left: 6px;
+}

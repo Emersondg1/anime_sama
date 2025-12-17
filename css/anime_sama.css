@@ -1,0 +1,342 @@
+*{
+    box-sizing:content-box;
+}
+
+:root{
+    --primaire-color:rgba(0, 0, 0, 0.75);
+    --secondaire-color:white;
+    --tertiare-color:blue;
+    --quaternaire-color: #ffffff;
+
+}
+
+body{
+  background-color: var(--primaire-color);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+header {
+  background-color: var(--primaire-color);
+}
+
+.generale{
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--primaire-color);
+    width: 100%;
+    font-size: x-large;
+    padding: 5px;
+}
+
+
+
+
+
+.côté_1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+    background-color: var(--primaire-color);
+     font-size: x-large;
+}
+
+
+
+.logo {
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  width: 184px;
+  height: 48px;
+}
+
+.as-logo {
+  width: 167px;
+  height: 32px;
+}
+
+.drapeau{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 49px;
+    height: 36px;
+}
+
+.as-drapeau {
+width: 37px;
+  height: 25px;
+}
+
+.site{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+}
+
+.as-site {
+  width: 20px;
+  height: 20px;
+  color: white;
+}
+
+
+
+
+.côté_2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.recherche{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 254px;
+    height: 39px;
+    border: 1px solid rgba(70, 100, 150, 0.2);
+    border-radius: 6px;
+    background: rgba(10, 18, 29, 0.6);
+    gap: 0.5rem;
+    margin-right: 20px;
+   
+
+}
+
+.as-r {
+
+    width: 20px;
+    height: 20px;
+    color: white;
+
+}
+
+.côté_2 input{
+    border: none;
+    background-color: transparent;
+    width: 192px;
+    height: 21px;
+    background: transparent;
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 600;
+    outline: none;
+}
+
+.Catalogue{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.as-catalogue {
+  width: 28px;
+  height: 28px;
+}
+
+.as-catalogue  svg {
+  
+  color: white;  
+}
+
+.Planning {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px ;
+}
+
+.as-planning svg {
+  width: 21px;
+  height: 21px;
+  color: white;
+}
+
+
+.Aide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px ;
+}
+
+.as-aide svg {
+  width: 21px;
+  height: 21px;
+  color: white;
+}
+
+.Profil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px ;
+}
+
+.as-profil svg {
+  width: 21px;
+  height: 21px;
+  color: white;
+}
+
+
+.partie_2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primaire-color);
+}
+
+.côté_3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primaire-color);
+}
+
+
+
+footer {
+
+  background: linear-gradient(90deg, rgba(0,0,0,0.96), rgba(0,0,0,0.96));
+ 
+  backdrop-filter: blur(8px);
+  color: #cbd5e1;
+  font-size: 0.875rem;
+  width: 100%;
+}
+
+footer div {
+  margin-left: 20px;
+}
+
+
+
+.Renseignement div {
+  line-height: 1.5rem;
+  width: 350px;
+}
+
+.titre {
+  color: white;
+
+}
+
+.Renseignement {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.information .lien .soutien {
+  color: #cbd5e1;
+}
+
+
+
+.lien section a {
+  text-decoration: none;
+  color: #cbd5e1;
+}
+
+.lien section {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.soutien{
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.soutien ul li  {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+
+
+.soutien a  {
+  text-decoration: none;
+}
+
+.soutien section a {
+  text-decoration: none;
+  color: #cbd5e1;
+
+}
+
+
+.Renseignement2 {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px;
+  padding-left: 0;
+
+}
+
+.logo_footer1  {
+  display: flex;
+  align-items: center;
+  gap: 12px ;
+  width: 199px;
+  height: 42px;
+}
+
+
+.logo_footer1 div  {
+  width: 145px;
+  height: 42px;
+}
+
+
+.copyright {
+  color:#8ea8bb; 
+  font-weight:700;
+} 
+
+
+
+.logo_footer2 svg {
+  height: 18px;
+  width: 18px;
+  color: white;
+
+}
+
+.soutien {
+  width: 345px;
+  height: 128px;
+}
+
+
+.links {
+  display: flex;  
+  flex-direction: column;
+}
+
+.links a {
+  display: flex;  
+  align-items: center;
+  gap: 3px;
+}
+
+.flag {
+  width: 24px;
+  height: 16px;
+}
